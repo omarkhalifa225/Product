@@ -1,0 +1,174 @@
+:root {
+    --main-bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --primary-color: #007bff;
+    --text-dark: #333;
+    --label-color: #777;
+    --border-color: #ddd;
+}
+
+body {
+    background-color: var(--main-bg);
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    color: var(--text-dark);
+}
+
+.container-fluid {
+    background: var(--card-bg);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05); 
+    max-width: 800px;
+    margin-top: 50px;
+    padding: 40px !important;
+}
+
+
+.form-group {
+    position: relative;
+    margin-bottom: 30px; 
+}
+
+.form-group input, 
+.form-group textarea {
+    width: 100%;
+    padding: 18px 15px; 
+    font-size: 18px; 
+    border: 2px solid var(--border-color);
+    border-radius: 10px;
+    background: transparent;
+    outline: none;
+    transition: all 0.3s ease;
+    color: var(--text-dark);
+}
+
+
+.form-group {
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.form-group input, 
+.form-group textarea {
+    width: 100%;
+    padding: 15px; 
+    font-size: 18px;
+    border: 2px solid var(--border-color);
+    border-radius: 10px;
+    background: transparent !important;
+    outline: none;
+    transition: all 0.3s ease-in-out;
+    color: var(--text-dark);
+}
+
+
+.form-group label {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%); 
+    font-size: 18px;
+    color: #999;
+    background: #fff; 
+    padding: 0 8px;
+    transition: all 0.3s ease-in-out;
+    pointer-events: none;
+    z-index: 10;
+}
+
+
+.form-group textarea ~ label {
+    top: 25px; 
+}
+
+.form-group input:focus ~ label,
+.form-group input:not(:placeholder-shown) ~ label,
+.form-group textarea:focus ~ label,
+.form-group textarea:not(:placeholder-shown) ~ label {
+    top: 0; /* يصعد للبوردر العلوي */
+    font-size: 14px;
+    color: var(--primary-color);
+    font-weight: bold;
+    transform: translateY(-50%) scale(0.9); 
+}
+
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.1);
+}
+
+
+#btnadd {
+    width: 100%;
+    padding: 12px;
+    font-size: 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+#searsh {
+    border-radius: 50px ; 
+    padding: 15px 25px ; 
+    margin-top: 30px;
+    border: 2px solid #eee ;
+    background-color: #fff ;
+    font-size: 18px;
+    transition: all 0.3s ease-in-out;
+}
+
+
+.form-group #searsh ~ label {
+    left: 30px; 
+    top: 65%;
+    transform: translateY(-50%);
+    background: transparent; 
+}
+
+
+.form-group #searsh:focus ~ label,
+.form-group #searsh:not(:placeholder-shown) ~ label {
+    top: 32%; 
+    font-size: 14px;
+    color: var(--primary-color);
+    background: #fff; 
+    padding: 0 10px;
+    transform: translateY(-50%);
+}
+
+
+#searsh:focus {
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.1) !important;
+    outline: none;
+}
+
+
+.table {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    margin-top: 30px;
+}
+
+.table thead {
+    background-color: #007bff !important;
+    color: white;
+}
+
+.table th, .table td {
+    padding: 15px;
+    vertical-align: middle;
+    border: none;
+    font-size: 16px;
+}
+
+.table tbody tr {
+    border-bottom: 1px solid #eee;
+    transition: 0.2s;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f8ff;
+}

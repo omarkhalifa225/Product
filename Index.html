@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/bootstrap.min.css">
+    <link rel="stylesheet" href="style/all.min.css">
+    <link rel="stylesheet" href="style/styleProduct.css">
+    <title>Product</title>
+</head>
+<body>
+    <section id="Product">
+        <div class="container-fluid p-5 ">
+<div class="form-group">
+    <input type="text" id="productName" placeholder=" ">
+    <label for="productName">Product Name</label>
+</div>
+
+<div class="form-group">
+    <input type="text" id="productPrice" placeholder=" ">
+    <label for="productPrice">Product Price</label>
+</div>
+
+<div class="form-group">
+    <input type="text" id="productCategory" placeholder=" ">
+    <label for="productCategory">Product Category</label>
+</div>
+
+<div class="form-group">
+    <textarea id="Desc" placeholder=" "></textarea>
+    <label for="Desc">Description</label>
+</div>
+            <button class="btn btn-outline-info" id="btnadd">Add Product</button>
+        </div>
+        <div class="container">
+      <div class="form-group w-75 mx-auto">
+    <input onkeyup="searsh(this.value);" type="text" placeholder=" " id="searsh">
+    <label for="searsh">Search Products...</label>
+</div>
+            <table class="table w-75  m-auto col-md-8 col-sm-8">
+                <thead>
+                    <th>Index</th>
+                    <th>ProductName</th>
+                    <th>ProductPrice</th>
+                    <th>ProductCategory</th>
+                    <th>Descrption</th>
+                    <th>Update</th>
+                    <th>Delete</th>
+                </thead>
+                <tbody id="tbody" class=" text-center">
+                   
+                </tbody>
+            </table>
+
+        </div>
+    </section>
+    
+
+    <script src="script/bootstrap.min.js"></script>
+    <script src="script/script.js"></script>
+</body>
+</html>
